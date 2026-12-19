@@ -1,6 +1,6 @@
 # Workera PMM work sample
 
-An independent portfolio study for Jolies Tan. Built separately from joliesme/ahrefs-sample; that repository and the original resume were not modified.
+An independent portfolio study for Workera.
 
 Open `index.html` directly in a browser. There are no dependencies, external fonts, API keys, analytics, network calls or build steps. For an HTTP preview, run `python3 -m http.server 8000` from this directory and visit http://localhost:8000.
 
