@@ -1,0 +1,1 @@
+{"name":"workera-pmm-work-sample","version":"1.0.0","private":true,"description":"Independent Workera PMM portfolio by Jolies Tan","scripts":{"test":"node --test tests/model.test.cjs","start":"python3 -m http.server 8000"}}
